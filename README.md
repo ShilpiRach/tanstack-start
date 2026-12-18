@@ -24,7 +24,7 @@ here has been qualified on a live App Service Builder deployment yet.
 The project was scaffolded with
 `npx @tanstack/cli create --framework React --blank --deployment nitro` and trimmed.
 `npm run build` (`vite build`) writes a standalone server to `.output/`;
-`npm start` runs `server.mjs`, which defaults `HOST=0.0.0.0` and `PORT=3000`
+`npm start` runs `scripts/start.mjs`, which defaults `HOST=0.0.0.0` and `PORT=3000`
 and imports `.output/server/index.mjs`.
 
 ## Feature test matrix
@@ -176,7 +176,7 @@ src/routes/                file routes and server routes (src/routes/api/*)
 src/components/            not-found and error components
 public/                    static assets
 vite.config.ts             TanStack Start, React, and Nitro Vite plugins
-server.mjs                 npm start entry (HOST/PORT defaults, runs .output/server/index.mjs)
+scripts/start.mjs          npm start entry (HOST/PORT defaults, runs .output/server/index.mjs)
 builder.yaml               App Service Builder component contract
 scripts/verify.ps1         HTTP verification (local or deployed)
 test/server.test.mjs       Node.js integration tests against the production build

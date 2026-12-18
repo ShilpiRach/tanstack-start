@@ -51,7 +51,7 @@ async function serverFunctionAction() {
 
 before(async () => {
   port = await freePort()
-  server = spawn(process.execPath, ['server.mjs'], {
+  server = spawn(process.execPath, ['scripts/start.mjs'], {
     env: { ...process.env, PORT: String(port), HOST: '127.0.0.1' },
     stdio: ['ignore', 'pipe', 'inherit'],
   })
