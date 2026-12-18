@@ -10,7 +10,7 @@
     "build": "vite build",
     "start": "node scripts/start.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "node --test test/"
+    "test": "node --test \"test/**/*.test.mjs\""
   },
   "dependencies": {
     "@tanstack/react-router": "^1.171.0",
