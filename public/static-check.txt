@@ -1,0 +1,1 @@
+TanStack Start static asset from public/
